@@ -1049,6 +1049,41 @@ body.lang-pt .applications-headline-pt{display:block;font-size:clamp(38px,4vw,54
 
 /* ── FOOTER ── */
 footer{border-top:1px solid var(--border);padding:32px 60px;display:flex;justify-content:space-between;align-items:center;}
+/* ===== PRR / NextGenerationEU — publicitação obrigatória ===== */
+#apoios{border-top:1px solid var(--border);padding:80px 60px;}
+.prr-wrap{max-width:1180px;margin:0 auto;}
+.prr-label{font-size:11px;letter-spacing:.18em;color:var(--gray);margin-bottom:18px;}
+.prr-title{font-size:clamp(26px,3vw,40px);line-height:1.1;color:var(--white);margin:0 0 34px;font-weight:600;}
+
+/* barra de financiamento: painel claro para os logos ficarem a cores */
+.prr-bar{background:#fff;border-radius:10px;padding:26px 34px;display:flex;align-items:center;
+         gap:44px;flex-wrap:wrap;justify-content:flex-start;margin-bottom:34px;}
+.prr-bar img{height:56px;width:auto;display:block;}
+.prr-bar .prr-ue{display:flex;align-items:center;gap:14px;}
+.prr-bar .prr-ue span{font-size:12px;line-height:1.3;color:#07111F;max-width:150px;font-weight:600;}
+
+.prr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;
+          background:var(--border);border:1px solid var(--border);border-radius:8px;overflow:hidden;}
+.prr-cell{background:var(--card-bg);padding:22px 24px;}
+.prr-k{font-size:10px;letter-spacing:.16em;color:var(--gray);margin-bottom:9px;}
+.prr-v{font-size:15px;color:var(--text-hi);line-height:1.45;}
+.prr-v strong{color:var(--white);}
+.prr-desc{margin-top:30px;font-size:15px;line-height:1.7;color:var(--text-mid);max-width:860px;}
+
+@media(max-width:860px){
+  #apoios{padding:52px 20px;}
+  .prr-bar{gap:26px;padding:22px;justify-content:center;}
+  .prr-bar img{height:42px;}
+  .prr-bar .prr-ue{flex-direction:column;text-align:center;gap:8px;}
+  .prr-bar .prr-ue span{max-width:200px;}
+}
+
+/* mini-barra no rodapé */
+.fprr{display:flex;align-items:center;gap:20px;background:#fff;border-radius:6px;padding:12px 18px;margin:0 auto;}
+.fprr img{height:30px;width:auto;display:block;}
+.fprr span{font-size:9px;line-height:1.25;color:#07111F;max-width:112px;font-weight:600;}
+@media(max-width:860px){.fprr{flex-wrap:wrap;justify-content:center;}}
+
 .flogo{width:min(300px,55vw);height:auto;opacity:0.35;}
 .fcopy{font-family:'Nunito Sans',sans-serif;font-size:9px;letter-spacing:2px;color:rgba(87,103,127,0.5);text-transform:uppercase;}
 
@@ -1220,6 +1255,7 @@ footer{border-top:1px solid var(--border);padding:32px 60px;display:flex;justify
     <li><a href="#d2w-section" data-en="D2W" data-pt="D2W">D2W</a></li>
     <li><a href="#projects" data-en="PROJECTS" data-pt="PROJETOS">PROJECTS</a></li>
     <li><a href="#recognition" data-en="RECOGNITION" data-pt="RECONHECIMENTO">RECOGNITION</a></li>
+      <li><a href="#apoios" data-en="FUNDING" data-pt="APOIOS">FUNDING</a></li>
     <li><a href="#about" data-en="ABOUT" data-pt="SOBRE">ABOUT</a></li>
     <li><a href="#contact" data-en="CONTACT" data-pt="CONTATO">CONTACT</a></li>
   </ul>
@@ -2083,6 +2119,53 @@ footer{border-top:1px solid var(--border);padding:32px 60px;display:flex;justify
   </div>
 </section>
 
+<!-- ===== APOIOS / PRR — publicitação obrigatória (OT 5/2021) ===== -->
+<section id="apoios">
+  <div class="prr-wrap">
+    <div class="prr-label" data-en="FUNDING &amp; SUPPORT" data-pt="APOIOS E FINANCIAMENTO">FUNDING &amp; SUPPORT</div>
+    <h2 class="prr-title" data-en="Financed by the Recovery and Resilience Plan." data-pt="Financiado pelo Plano de Recuperação e Resiliência.">Financed by the Recovery and Resilience Plan.</h2>
+
+    <!-- barra de financiamento: PRR · República Portuguesa · UE/NextGenerationEU -->
+    <div class="prr-bar">
+      <img src="apoios/prr.png" alt="Plano de Recuperação e Resiliência">
+      <img src="apoios/republica-portuguesa.png" alt="República Portuguesa">
+      <div class="prr-ue">
+        <img src="apoios/emblema-ue.png" alt="União Europeia">
+        <span>Financiado pela União Europeia<br>NextGenerationEU</span>
+      </div>
+    </div>
+
+    <div class="prr-grid">
+      <div class="prr-cell">
+        <div class="prr-k" data-en="OPERATION" data-pt="OPERAÇÃO">OPERATION</div>
+        <div class="prr-v"><strong>Nº 23611</strong><br><span data-en="Vouchers for Startups — New Digital/Technological Products" data-pt="Vouchers para Startups — Novos Produtos Digitais/Tecnológicos">Vouchers for Startups — New Digital/Technological Products</span></div>
+      </div>
+      <div class="prr-cell">
+        <div class="prr-k" data-en="CALL" data-pt="AVISO">CALL</div>
+        <div class="prr-v">AAC N.º 21/C16-i02/2025</div>
+      </div>
+      <div class="prr-cell">
+        <div class="prr-k" data-en="FINAL BENEFICIARY" data-pt="BENEFICIÁRIO FINAL">FINAL BENEFICIARY</div>
+        <div class="prr-v">SST — Smart Secure Technologies Unipessoal Lda.<br>NIPC 514513314</div>
+      </div>
+      <div class="prr-cell">
+        <div class="prr-k" data-en="APPROVED SUPPORT" data-pt="APOIO APROVADO">APPROVED SUPPORT</div>
+        <div class="prr-v"><strong>30.000,00 €</strong><br><span data-en="Non-repayable grant · 100% rate" data-pt="Incentivo não reembolsável · taxa de 100%">Non-repayable grant · 100% rate</span></div>
+      </div>
+      <div class="prr-cell">
+        <div class="prr-k" data-en="MANAGING BODY" data-pt="ENTIDADE GESTORA">MANAGING BODY</div>
+        <div class="prr-v">IAPMEI — <span data-en="Agency for Competitiveness and Innovation" data-pt="Agência para a Competitividade e Inovação">Agency for Competitiveness and Innovation</span></div>
+      </div>
+      <div class="prr-cell">
+        <div class="prr-k" data-en="IMPLEMENTATION PERIOD" data-pt="PERÍODO DE EXECUÇÃO">IMPLEMENTATION PERIOD</div>
+        <div class="prr-v" data-en="Concluded by 30 June 2026" data-pt="Concluído até 30 de junho de 2026">Concluded by 30 June 2026</div>
+      </div>
+    </div>
+
+    <p class="prr-desc" data-en="The project develops new digital and technological products within the D2W Platform, aimed at measuring, actuating and modelling human movement. Its contracted result is one product or service with a strong digital/technological component and scalability potential. The operation is financed by the European Union — NextGenerationEU, through Portugal's Recovery and Resilience Plan, under the Vouchers for Startups measure managed by IAPMEI." data-pt="O projeto desenvolve novos produtos digitais e tecnológicos no âmbito da D2W Platform, orientados para medir, atuar e modelar o movimento humano. O resultado contratualizado é 1 produto ou serviço com forte componente digital/tecnológica e potencial de escalabilidade. A operação é financiada pela União Europeia — NextGenerationEU, através do Plano de Recuperação e Resiliência de Portugal, no âmbito da medida Vouchers para Startups, gerida pelo IAPMEI.">The project develops new digital and technological products within the D2W Platform, aimed at measuring, actuating and modelling human movement. Its contracted result is one product or service with a strong digital/technological component and scalability potential. The operation is financed by the European Union — NextGenerationEU, through Portugal's Recovery and Resilience Plan, under the Vouchers for Startups measure managed by IAPMEI.</p>
+  </div>
+</section>
+
 <footer>
   <svg class="flogo" viewBox="0 0 1774.2 143.4" xmlns="http://www.w3.org/2000/svg">
     <path d="M168.5,13.6l-20.5,26.7h-36.6v75.9h-31.7V40.3H31.5l20.5-26.7h116.5Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="5"/>
@@ -2097,6 +2180,7 @@ footer{border-top:1px solid var(--border);padding:32px 60px;display:flex;justify
     <path d="M1584.2,116.1h-42.5l-22.8-27.1h-48.7v27.1h-31.7v-52.4h89.2c9.8,0,17.5-4.4,17.5-11.5s-6.6-12-17.5-12h-89.2l20.7-26.7h65.9c23.3,0,52.7,7.4,52.7,36.6s-10,29.1-26.8,32.5c3.5,2.6,7.4,6.3,14.4,13.5l18.9,19.9Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="5"/>
     <path d="M1741.6,13.6l-60.9,68.7v33.9h-31.9v-34l-62.5-68.5h40.8l24.5,28.5c3.2,3.7,11.8,13,14,16.1,2-2.9,5.5-7.4,12.9-16.2l23.3-28.4h39.9Z" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="5"/>
   </svg>
+  <div class="fprr"><img src="apoios/prr.png" alt="Plano de Recuperação e Resiliência"><img src="apoios/republica-portuguesa.png" alt="República Portuguesa"><img src="apoios/emblema-ue.png" alt="União Europeia"><span>Financiado pela União Europeia<br>NextGenerationEU</span></div>
   <div class="fcopy">© 2026 TWIN FACTORY · ALL RIGHTS RESERVED</div>
 </footer>
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
